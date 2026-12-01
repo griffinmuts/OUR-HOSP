@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="OUR HOSP — hospital information and health education.">
+<title>OUR HOSP | Home</title>
+<style>
+:root{--navy:#12334d;--blue:#176da5;--teal:#087f8c;--pale:#e8f5f8;--bg:#f5f9fc;--ink:#20394b;--muted:#63798a;--line:#dce7ee;--white:#fff}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:85px}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 system-ui,-apple-system,Segoe UI,Arial,sans-serif}a{color:inherit;text-decoration:none}button,input,select{font:inherit}.top{background:var(--navy);color:#e9f5fb;padding:8px 5%;font-size:.88rem;display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap}.nav{position:sticky;top:0;z-index:5;background:#ffffffed;backdrop-filter:blur(10px);border-bottom:1px solid var(--line);padding:12px 5%;display:flex;justify-content:space-between;align-items:center;gap:20px}.brand{font-size:1.35rem;font-weight:850;color:var(--navy);display:flex;align-items:center;gap:10px}.mark{display:grid;place-items:center;background:linear-gradient(145deg,#2189c1,#087f8c);color:white;width:38px;height:38px;border-radius:12px;font-size:1.4rem}.links{display:flex;gap:18px;flex-wrap:wrap}.links a{font-size:.92rem;font-weight:650;color:#35546a}.links a:hover{color:var(--teal)}.menu{display:none;background:white;border:1px solid var(--line);border-radius:9px;padding:8px 12px;color:var(--navy)}main{max-width:1160px;margin:auto;padding:24px 20px 60px}.notice{background:#fff8e8;border:1px solid #f0dba8;color:#674e19;border-radius:13px;padding:12px 15px;margin-bottom:20px;font-size:.92rem}.hero{background:linear-gradient(120deg,#e4f4fa,#edf9f6);border:1px solid #d5eaf0;border-radius:23px;padding:30px;display:flex;align-items:center;justify-content:space-between;gap:20px}.hero h1{font-size:clamp(2rem,5vw,3rem);line-height:1.12;color:var(--navy);margin:10px 0}.hero p{max-width:650px;color:#536d80;margin:0}.heroart{width:145px;height:135px;flex-shrink:0;border-radius:28px;background:linear-gradient(145deg,#a8e4e5,#268db9);display:grid;place-items:center;font-size:4.5rem;color:white;box-shadow:inset -12px -12px 24px #145c8050}.tag{display:inline-block;background:#d9f0f3;color:#087481;border-radius:30px;padding:4px 11px;font-size:.78rem;font-weight:750}h2{color:var(--navy);font-size:1.65rem;margin:34px 0 5px}.intro{color:var(--muted);margin:0 0 16px}.tiles{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}.tile{background:white;border:1px solid var(--line);border-radius:16px;padding:18px;box-shadow:0 4px 15px #173e5709;transition:.2s}.tile:hover,.condition:hover{transform:translateY(-3px);box-shadow:0 10px 24px #173e5718;border-color:#a6d3df}.ico{width:44px;height:44px;border-radius:13px;background:var(--pale);display:grid;place-items:center;font-size:1.5rem;margin-bottom:10px}.tile strong{display:block;color:var(--navy)}.tile small{color:var(--muted)}section{margin-top:35px}.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:13px}.info{background:white;border:1px solid var(--line);border-radius:15px;padding:17px}.info b{color:var(--navy)}.search{display:flex;gap:10px;flex-wrap:wrap;margin:16px 0}.search input,.search select{background:white;border:1px solid var(--line);border-radius:10px;padding:11px 13px}.search input{flex:1;min-width:200px}.conditiongrid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}.condition{border:1px solid var(--line);border-radius:14px;background:white;padding:15px;text-align:left;cursor:pointer;transition:.2s;color:var(--ink)}.condition span{font-size:1.45rem}.condition b{display:block;color:var(--navy);margin-top:5px}.condition small{color:var(--muted)}.detail{display:none;margin-top:17px;padding:20px;background:#eff9fb;border:1px solid #b9dce5;border-radius:16px}.detail.show{display:block}.detail h3{color:var(--navy);margin:0}.detail h4{color:#087481;margin:14px 0 2px}.detail p{margin:3px 0}.medgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:13px}.med{background:white;border:1px solid var(--line);border-radius:15px;padding:16px}.medpic{height:80px;border-radius:12px;background:var(--pale);display:grid;place-items:center;font-size:2.4rem;margin-bottom:10px}.med h3{color:var(--navy);font-size:1rem;margin:0}.med p{font-size:.9rem;color:var(--muted);margin:5px 0}.warning{background:#fff7e8;border-left:4px solid #d59a2c;border-radius:8px;padding:13px;margin-top:15px;font-size:.91rem}.emergency{background:#fff0ef;border:1px solid #f1c9c5;border-radius:16px;padding:19px}.emergency h3{color:#a52a22;margin:0}.contact{display:grid;grid-template-columns:1fr 1fr;gap:14px}.contact .info{padding:20px}.contact input,.contact textarea{width:100%;border:1px solid var(--line);border-radius:9px;padding:11px;margin:5px 0 12px}.contact textarea{min-height:100px}.btn{background:var(--blue);color:white;border:0;border-radius:10px;padding:11px 16px;font-weight:700;cursor:pointer}.foot{background:var(--navy);color:#d9e9f2;text-align:center;padding:27px 15px}.foot strong{color:white}.muted{color:var(--muted);font-size:.9rem}
+@media(max-width:850px){.tiles{grid-template-columns:repeat(2,1fr)}.cards,.medgrid,.conditiongrid{grid-template-columns:repeat(2,1fr)}}@media(max-width:620px){.menu{display:block}.links{display:none;position:absolute;top:62px;left:0;right:0;background:white;padding:15px 5%;border-bottom:1px solid var(--line);flex-direction:column}.links.open{display:flex}.hero{padding:22px}.heroart{width:85px;height:85px;font-size:2.8rem}.cards,.medgrid,.conditiongrid,.contact{grid-template-columns:1fr}.top{font-size:.78rem}main{padding:17px 14px 45px}}
+</style>
+</head>
+<body>
+<div class="top"><span><b>OUR HOSP</b> · Hospital information & health education</span><span>For emergencies, seek immediate medical help.</span></div>
+<nav class="nav"><a class="brand" href="index.html"><span class="mark">✚</span> OUR HOSP</a><button class="menu" id="menu">☰ Menu</button><div class="links" id="links"><a href="services.html">Our Services</a><a href="departments.html">Departments</a><a href="health.html">Health information</a><a href="medicines.html">Medicines</a><a href="about.html">About</a><a href="contact.html">Contact</a></div></nav>
+<main id="home">
+<div class="notice"><b>Health notice:</b> This website provides general education only. It does not diagnose, prescribe or replace advice from a qualified health professional.</div>
+<div class="hero"><div><span class="tag">WELCOME TO OUR HOSP</span><h1>Your health.<br>Our priority.</h1><p>Find general hospital information, explore medical departments and learn about health conditions, prevention and medicines.</p></div><div class="heroart" aria-label="Medical cross illustration">✚</div></div>
+<h2>Explore OUR HOSP</h2><p class="intro">Choose a section to get started.</p>
+<div class="tiles">
+<a class="tile" href="services.html"><div class="ico">🩺</div><strong>Our Services</strong><small>Hospital services and support</small></a>
+<a class="tile" href="departments.html"><div class="ico">🏥</div><strong>Departments</strong><small>Explore hospital departments</small></a>
+<a class="tile" href="health.html"><div class="ico">🧬</div><strong>Health Information</strong><small>Conditions, symptoms and prevention</small></a>
+<a class="tile" href="medicines.html"><div class="ico">💊</div><strong>Medicines</strong><small>Medicine education and safety</small></a>
+<a class="tile" href="about.html"><div class="ico">ℹ️</div><strong>About Us</strong><small>About this website</small></a>
+<a class="tile" href="contact.html"><div class="ico">✉️</div><strong>General Enquiries</strong><small>Non-urgent questions</small></a>
+<a class="tile" href="emergency.html"><div class="ico">🚑</div><strong>Emergency Information</strong><small>What to do in an emergency</small></a>
+<a class="tile" href="health.html"><div class="ico">🌿</div><strong>Prevention & Wellness</strong><small>Everyday health guidance</small></a>
+</div>
+
+
+
+
+
+
+
+
+
+
+</main>
+<footer class="foot"><strong>OUR HOSP</strong><p>Hospital information and health education.</p><small>Verify all hospital-specific information before publishing.</small></footer>
+<script>
+const menu=document.getElementById('menu');
+if(menu) menu.addEventListener('click',()=>document.getElementById('links').classList.toggle('open'));
+document.querySelectorAll('.links a').forEach(a=>a.addEventListener('click',()=>document.getElementById('links').classList.remove('open')));
+</script>
+</body>
+</html>
